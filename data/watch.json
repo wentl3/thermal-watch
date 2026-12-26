@@ -1,0 +1,986 @@
+{
+ "schema": 1,
+ "rules_read_on": "2026-12-26",
+ "standards_read_on": "2026-12-24",
+ "standards_unread": 0,
+ "dates_partial": 0,
+ "stale_since": {},
+ "upcoming": [
+  {
+   "date": "2026-12-30",
+   "dates": "…at the hearing, along with a summary of the testimony, by this date. December 30, 2026: Submit written comments by this date. January 14, 2027: The Section…",
+   "focus": [],
+   "kind": "意見截止",
+   "manual": false,
+   "relative": true,
+   "title": "Request for Comments Concerning Proposed Modification of Section 301 Action on Brazil's Acts, Policies, and Practices Related to Digital Trade and Electronic Payment Services; Unfair, Preferential Tariffs; Anti-Corruption Enforcement; Intellectual Property Protection; Ethanol Market Access; and Illegal Deforestation",
+   "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24231/request-for-comments-concerning-proposed-modification-of-section-301-action-on-brazils-acts-policies",
+   "variants": []
+  },
+  {
+   "date": "2027-01-01",
+   "dates": null,
+   "focus": [
+    "電池／儲能"
+   ],
+   "kind": "可開始適用",
+   "manual": true,
+   "relative": false,
+   "title": "IMDG Code 43-26（海運危險品）可自願適用；2028-01-01 起強制",
+   "url": "https://www.dnv.com/news/2026/imo-mcs-111-new-mass-code-adopted/",
+   "variants": []
+  },
+  {
+   "date": "2027-01-02",
+   "dates": null,
+   "focus": [
+    "變壓器／開關設備"
+   ],
+   "kind": "漲價生效",
+   "manual": true,
+   "relative": false,
+   "title": "Eaton 美洲電氣、EMEA、GIS 普遍漲價（沒公布幅度）",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/11/03/eaton-etn-q3-2026-earnings-call-transcript/",
+   "variants": []
+  },
+  {
+   "date": "2027-01-05",
+   "dates": "January 5, 2027: To be assured of consideration, submit requests to appear at the hearings, along with a summary of the testimony, by this date. January 5,…",
+   "focus": [
+    "台灣",
+    "中國供應"
+   ],
+   "kind": "申請出席截止、意見截止",
+   "manual": false,
+   "relative": false,
+   "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Taiwan Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24558/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+   "variants": [
+    "Taiwan",
+    "Cambodia",
+    "Korea",
+    "Thailand",
+    "Japan",
+    "India",
+    "China",
+    "Bangladesh",
+    "Switzerland",
+    "Singapore",
+    "Vietnam",
+    "Indonesia",
+    "the European Union",
+    "Malaysia"
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "dates": "This interim final rule is effective on January 5, 2027. As explained in Section VII, licensed customs brokers may submit requests for delayed compliance with…",
+   "focus": [
+    "進口人"
+   ],
+   "kind": "生效、意見截止",
+   "manual": false,
+   "relative": false,
+   "title": "Heightened Requirements for Foreign Importers of Record",
+   "url": "https://www.federalregister.gov/documents/2026/11/06/2026-22735/heightened-requirements-for-foreign-importers-of-record",
+   "variants": []
+  },
+  {
+   "date": "2027-01-05",
+   "dates": "Effective January 5, 2027 through August 27, 2027. Comments: Comments on this correction rule must be received by January 21, 2027. Request for Adjustment and…",
+   "focus": [],
+   "kind": "生效",
+   "manual": false,
+   "relative": false,
+   "title": "DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",
+   "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and",
+   "variants": []
+  },
+  {
+   "date": "2027-01-06",
+   "dates": "Comments may be submitted at any time but must be received by January 6, 2027.",
+   "focus": [
+    "電池／儲能"
+   ],
+   "kind": "意見截止",
+   "manual": false,
+   "relative": false,
+   "title": "Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and Their Derivatives",
+   "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25552/notice-of-request-for-public-comments-on-section-232-national-security-investigation-of-imports-of",
+   "variants": []
+  },
+  {
+   "date": "2027-01-09",
+   "dates": "The modifications announced in the annexes to this notice further extend the exclusions through 11:59 p.m. eastern time on January 9, 2027.",
+   "focus": [
+    "中國供應"
+   ],
+   "kind": "日期見原句",
+   "manual": false,
+   "relative": false,
+   "title": "Notice of Product Exclusion Extensions: China's Acts, Policies, and Practices Related to Technology Transfer, Intellectual Property, and Innovation",
+   "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22925/notice-of-product-exclusion-extensions-chinas-acts-policies-and-practices-related-to-technology",
+   "variants": []
+  },
+  {
+   "date": "2027-01-09",
+   "dates": "November 9, 2026: The actions taken in this investigation are further suspended through 11:59 p.m. Eastern Time on January 9, 2027.",
+   "focus": [
+    "中國供應",
+    "航運"
+   ],
+   "kind": "日期見原句",
+   "manual": false,
+   "relative": false,
+   "title": "Notice of Modification of Section 301 Action: China's Targeting of the Maritime, Logistics, and Shipbuilding Sectors for Dominance",
+   "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22867/notice-of-modification-of-section-301-action-chinas-targeting-of-the-maritime-logistics-and",
+   "variants": []
+  },
+  {
+   "date": "2027-01-10",
+   "dates": "…interim final rule published at 90 FR 47201, on September 30, 2025, and stayed on November 10, 2025, at 90 FR 50857, are further stayed until January 10, 2027.",
+   "focus": [],
+   "kind": "日期見原句",
+   "manual": false,
+   "relative": false,
+   "title": "Extension of the Suspension of Expansion of End-User Controls for Affiliates of Certain Listed Entities",
+   "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22793/extension-of-the-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed",
+   "variants": []
+  },
+  {
+   "date": "2027-01-14",
+   "dates": "…January 14, 2027: The Section 301 Committee will convene a public hearing in Conference Rooms 1 and 2 at 1724 F Street NW, Washington DC, beginning at 10…",
+   "focus": [],
+   "kind": "聽證",
+   "manual": false,
+   "relative": true,
+   "title": "Request for Comments Concerning Proposed Modification of Section 301 Action on Brazil's Acts, Policies, and Practices Related to Digital Trade and Electronic Payment Services; Unfair, Preferential Tariffs; Anti-Corruption Enforcement; Intellectual Property Protection; Ethanol Market Access; and Illegal Deforestation",
+   "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24231/request-for-comments-concerning-proposed-modification-of-section-301-action-on-brazils-acts-policies",
+   "variants": []
+  },
+  {
+   "date": "2027-01-15",
+   "dates": "The comment period for the ANPRM published on September 2, 2026, at 91 FR 56408, is extended. Comments must be received on or before January 15, 2027.",
+   "focus": [
+    "進口人"
+   ],
+   "kind": "意見截止",
+   "manual": false,
+   "relative": false,
+   "title": "Heightened Import Disclosures for Supply Chain Visibility; Extension of Comment Period",
+   "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24149/heightened-import-disclosures-for-supply-chain-visibility-extension-of-comment-period",
+   "variants": []
+  },
+  {
+   "date": "2027-01-15",
+   "dates": "…DC, beginning at 10 a.m. If necessary, the hearing may continue on January 15, 2027. Seven calendar days after the last day of the public hearing: Submit…",
+   "focus": [],
+   "kind": "聽證",
+   "manual": false,
+   "relative": true,
+   "title": "Request for Comments Concerning Proposed Modification of Section 301 Action on Brazil's Acts, Policies, and Practices Related to Digital Trade and Electronic Payment Services; Unfair, Preferential Tariffs; Anti-Corruption Enforcement; Intellectual Property Protection; Ethanol Market Access; and Illegal Deforestation",
+   "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24231/request-for-comments-concerning-proposed-modification-of-section-301-action-on-brazils-acts-policies",
+   "variants": []
+  },
+  {
+   "date": "2027-01-19",
+   "dates": "…effective November 19, 2026. Comment due date: Comments on the revisions and additions in this rule must be received by BIS no later than January 19, 2027.",
+   "focus": [
+    "先進晶片"
+   ],
+   "kind": "意見截止",
+   "manual": false,
+   "relative": false,
+   "title": "Addressing Remote Access to Advanced Semiconductors",
+   "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+   "variants": []
+  },
+  {
+   "date": "2027-01-21",
+   "dates": "…2027. Comments: Comments on this correction rule must be received by January 21, 2027. Request for Adjustment and Exceptions date: Requests may continue to…",
+   "focus": [],
+   "kind": "意見截止",
+   "manual": false,
+   "relative": false,
+   "title": "DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",
+   "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and",
+   "variants": []
+  },
+  {
+   "date": "2027-01-25",
+   "dates": null,
+   "focus": [
+    "台灣"
+   ],
+   "kind": "聽證",
+   "manual": true,
+   "relative": false,
+   "title": "美國對台灣 301 關稅提案的聽證（提案最高 15%，諮商不滿意時最高 25%；未生效）",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/html/2026-24558.htm",
+   "variants": []
+  }
+ ],
+ "changes": [],
+ "standards": [
+  {
+   "changed_on": null,
+   "group": "模組與法規",
+   "id": "ul2755",
+   "label": "UL 2755 模組化資料中心",
+   "mode": "auto",
+   "ok_at": "2026-12-24",
+   "prev": null,
+   "status": "same",
+   "url": "https://www.shopulstandards.com/ProductDetail.aspx?productId=UL2755",
+   "value": "Edition 4 · 發布 2026-10-19",
+   "why": null
+  },
+  {
+   "changed_on": null,
+   "group": "模組與法規",
+   "id": "ul2140",
+   "label": "UL 2140 預製配電組件",
+   "mode": "auto",
+   "ok_at": "2026-12-24",
+   "prev": null,
+   "status": "same",
+   "url": "https://www.shopulstandards.com/ProductDetail.aspx?productId=UL2140",
+   "value": "Edition 1 · 發布 2026-08-31",
+   "why": null
+  },
+  {
+   "changed_on": null,
+   "group": "模組與法規",
+   "id": "nfpa70",
+   "label": "NEC（NFPA 70）第 646 條模組化資料中心",
+   "mode": "auto",
+   "ok_at": "2026-12-24",
+   "prev": null,
+   "status": "same",
+   "url": "https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70",
+   "value": "2026 版 · 下一版 2029",
+   "why": null
+  },
+  {
+   "changed_on": null,
+   "group": "儲能",
+   "id": "nfpa855",
+   "label": "NFPA 855 儲能系統安裝",
+   "mode": "auto",
+   "ok_at": "2026-12-24",
+   "prev": null,
+   "status": "same",
+   "url": "https://www.nfpa.org/codes-and-standards/nfpa-855-standard-development/855",
+   "value": "2026 版 · 下一版 2029",
+   "why": null
+  },
+  {
+   "changed_on": null,
+   "group": "儲能",
+   "id": "ul9540a",
+   "label": "UL 9540A 電池延燒試驗",
+   "mode": "auto",
+   "ok_at": "2026-12-24",
+   "prev": null,
+   "status": "same",
+   "url": "https://www.shopulstandards.com/ProductDetail.aspx?productId=UL9540A",
+   "value": "Edition 6 · 發布 2026-03-13",
+   "why": null
+  },
+  {
+   "changed_on": null,
+   "group": "儲能",
+   "id": "ul9540",
+   "label": "UL 9540 儲能系統",
+   "mode": "auto",
+   "ok_at": "2026-12-24",
+   "prev": null,
+   "status": "same",
+   "url": "https://www.shopulstandards.com/ProductDetail.aspx?productId=UL9540",
+   "value": "Edition 3 · 發布 2023-06-28 · 修訂 2025-03-07",
+   "why": null
+  },
+  {
+   "changed_on": null,
+   "group": "開關設備",
+   "id": "ul1558",
+   "label": "UL 1558 低壓開關設備",
+   "mode": "auto",
+   "ok_at": "2026-12-24",
+   "prev": null,
+   "status": "same",
+   "url": "https://www.shopulstandards.com/ProductDetail.aspx?productId=UL1558",
+   "value": "Edition 6 · 發布 2025-04-02 · 修訂 2026-06-26",
+   "why": null
+  },
+  {
+   "changed_on": null,
+   "group": "開關設備",
+   "id": "ul891",
+   "label": "UL 891 配電盤",
+   "mode": "auto",
+   "ok_at": "2026-12-24",
+   "prev": null,
+   "status": "same",
+   "url": "https://www.shopulstandards.com/ProductDetail.aspx?productId=UL891",
+   "value": "Edition 12 · 發布 2019-07-19 · 修訂 2025-03-21",
+   "why": null
+  },
+  {
+   "changed_on": null,
+   "group": "設施與 800 VDC",
+   "id": "ocp_odc",
+   "label": "OCP Open Data Center 設施設計原則",
+   "mode": "auto",
+   "ok_at": "2026-12-24",
+   "prev": null,
+   "status": "same",
+   "url": "https://www.opencompute.org/projects/data-center-facility/",
+   "value": "V1.0.0",
+   "why": null
+  },
+  {
+   "changed_on": null,
+   "group": "設施與 800 VDC",
+   "id": "ocp_diablo",
+   "label": "OCP Mt. Diablo 分離式電源櫃",
+   "mode": "auto",
+   "ok_at": "2026-12-24",
+   "prev": null,
+   "status": "same",
+   "url": "https://www.opencompute.org/projects/rack-and-power/",
+   "value": "V1.0.0",
+   "why": null
+  },
+  {
+   "changed_on": null,
+   "group": "設施與 800 VDC",
+   "id": "nv_dsx",
+   "label": "NVIDIA DSX 設施設計指南",
+   "mode": "auto",
+   "ok_at": "2026-12-24",
+   "prev": null,
+   "status": "same",
+   "url": "https://docs.nvidia.com/dsx/facilities-infra/reference-design-overview",
+   "value": "v2.0 · 2026-08-19",
+   "why": null
+  },
+  {
+   "changed_on": null,
+   "group": "液冷",
+   "id": "ocp_uqd",
+   "label": "OCP UQD 快接頭",
+   "mode": "auto",
+   "ok_at": "2026-12-24",
+   "prev": null,
+   "status": "same",
+   "url": "https://www.opencompute.org/projects/cooling-environments/",
+   "value": "V2.0.0",
+   "why": null
+  },
+  {
+   "changed_on": null,
+   "group": "液冷",
+   "id": "ocp_pg25",
+   "label": "OCP PG25 冷卻液",
+   "mode": "auto",
+   "ok_at": "2026-12-24",
+   "prev": null,
+   "status": "same",
+   "url": "https://www.opencompute.org/projects/cooling-environments/",
+   "value": "V1.0.0",
+   "why": null
+  },
+  {
+   "changed_on": null,
+   "group": "液冷",
+   "id": "ocp_water",
+   "label": "OCP 水基冷卻液",
+   "mode": "auto",
+   "ok_at": "2026-12-24",
+   "prev": null,
+   "status": "same",
+   "url": "https://www.opencompute.org/projects/cooling-environments/",
+   "value": "V1.3",
+   "why": null
+  },
+  {
+   "changed_on": null,
+   "group": "液冷",
+   "id": "ocp_cptest",
+   "label": "OCP 冷板測試規格",
+   "mode": "auto",
+   "ok_at": "2026-12-24",
+   "prev": null,
+   "status": "same",
+   "url": "https://www.opencompute.org/projects/cooling-environments/",
+   "value": "V1.0.0",
+   "why": null
+  },
+  {
+   "changed_on": null,
+   "group": "出貨",
+   "id": "imdg",
+   "label": "IMDG Code 海運危險品",
+   "mode": "auto",
+   "ok_at": "2026-12-24",
+   "prev": null,
+   "status": "same",
+   "url": "https://www.imo.org/en/publications/Pages/IMDG%20Code.aspx",
+   "value": "Amendment 42-24",
+   "why": null
+  },
+  {
+   "changed_on": null,
+   "group": "出貨",
+   "id": "ctu",
+   "label": "CTU Code 貨物裝載",
+   "mode": "auto",
+   "ok_at": "2026-12-24",
+   "prev": null,
+   "status": "same",
+   "url": "https://www.imo.org/en/OurWork/Safety/Pages/CTU-Code.aspx",
+   "value": "MSC.1/Circ.1497",
+   "why": null
+  },
+  {
+   "changed_on": null,
+   "group": "其他",
+   "id": "ieee3710",
+   "label": "IEEE P3710 模組化資料中心設計指南",
+   "mode": "auto",
+   "ok_at": "2026-12-24",
+   "prev": null,
+   "status": "same",
+   "url": "https://standards.ieee.org/ieee/3710/12116/",
+   "value": "Active PAR",
+   "why": null
+  },
+  {
+   "changed_on": null,
+   "group": "其他",
+   "id": "ieee3710_1",
+   "label": "IEEE P3710.1 300–1500 V DC 配電",
+   "mode": "auto",
+   "ok_at": "2026-12-24",
+   "prev": null,
+   "status": "same",
+   "url": "https://standards.ieee.org/ieee/3710.1/12521/",
+   "value": "Active PAR",
+   "why": null
+  },
+  {
+   "changed_on": null,
+   "group": "其他",
+   "id": "nfpa75",
+   "label": "NFPA 75 資訊設備防火",
+   "mode": "auto",
+   "ok_at": "2026-12-24",
+   "prev": null,
+   "status": "same",
+   "url": "https://www.nfpa.org/codes-and-standards/nfpa-75-standard-development/75",
+   "value": "2024 版 · 下一版 2028",
+   "why": null
+  },
+  {
+   "changed_on": null,
+   "group": "其他",
+   "id": "iec61439_1",
+   "label": "IEC 61439-1 低壓組裝",
+   "mode": "auto",
+   "ok_at": "2026-12-24",
+   "prev": null,
+   "status": "same",
+   "url": "https://webstore.iec.ch/en/publication/67026",
+   "value": "2020",
+   "why": null
+  },
+  {
+   "changed_on": null,
+   "group": "其他",
+   "id": "ocp_orw",
+   "label": "OCP Open Rack Wide 機櫃",
+   "mode": "auto",
+   "ok_at": "2026-12-24",
+   "prev": null,
+   "status": "same",
+   "url": "https://www.opencompute.org/projects/rack-and-power/",
+   "value": "V1.0.1",
+   "why": null
+  },
+  {
+   "changed_on": null,
+   "group": "模組與法規",
+   "id": "nec_tia1949",
+   "label": "NEC 臨時修訂 TIA 1949（擬刪 646.5 的 UL 2755 註記）",
+   "mode": "manual",
+   "ok_at": null,
+   "prev": null,
+   "status": "manual",
+   "url": "https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70",
+   "value": "意見期 2026-10-30 截止，結果未查到",
+   "why": "結果公告不在可自動讀取的欄位"
+  },
+  {
+   "changed_on": null,
+   "group": "液冷",
+   "id": "tc99",
+   "label": "ASHRAE TC 9.9 液冷公報",
+   "mode": "manual",
+   "ok_at": null,
+   "prev": null,
+   "status": "manual",
+   "url": "https://tpc.ashrae.org/Documents?cmtKey=fd4a4ee6-96a3-4f61-8b85-43418dfa988d",
+   "value": "2026-05、2026-10（二手）",
+   "why": "官方頁擋自動讀取"
+  },
+  {
+   "changed_on": null,
+   "group": "出貨",
+   "id": "ocp_ship",
+   "label": "OCP 液冷機櫃運輸與儲存",
+   "mode": "manual",
+   "ok_at": null,
+   "prev": null,
+   "status": "manual",
+   "url": "https://www.opencompute.org/projects/cooling-environments/",
+   "value": "2.0，2026-02-17",
+   "why": "專案頁沒有列版本字樣"
+  },
+  {
+   "changed_on": null,
+   "group": "其他",
+   "id": "ashrae904",
+   "label": "ASHRAE 90.4 資料中心能效",
+   "mode": "manual",
+   "ok_at": null,
+   "prev": null,
+   "status": "manual",
+   "url": "https://www.ashrae.org/technical-resources/bookstore/standard-90-4",
+   "value": "2025 版（二手）",
+   "why": "官方頁擋自動讀取"
+  },
+  {
+   "changed_on": null,
+   "group": "其他",
+   "id": "ashrae16p",
+   "label": "ASHRAE Guideline 1.6P 資料中心試車",
+   "mode": "manual",
+   "ok_at": null,
+   "prev": null,
+   "status": "manual",
+   "url": "https://www.ashrae.org/technical-resources/standards-and-guidelines/standards-actions",
+   "value": "第一次公開審查，2026-11-16 截止",
+   "why": "每週公告是 PDF"
+  },
+  {
+   "changed_on": null,
+   "group": "其他",
+   "id": "tia942",
+   "label": "ANSI/TIA-942 資料中心基礎設施",
+   "mode": "manual",
+   "ok_at": null,
+   "prev": null,
+   "status": "manual",
+   "url": "https://tiaonline.org/products/tia-942/",
+   "value": "C 版；AI 增補目標 2027 年中",
+   "why": "官方頁擋自動讀取"
+  }
+ ],
+ "rules": [
+  {
+   "comments_close_on": "2027-01-21",
+   "dates": "Effective January 5, 2027 through August 27, 2027. Comments: Comments on this correction rule must be received by January 21, 2027. Request for Adjustment and Exceptions date: Requests may continue to be submitted on a rolling basis through August 27, 2027.",
+   "effective_on": "2027-01-05",
+   "focus": [],
+   "label": "出口管制 BIS 規則",
+   "publication_date": "2026-12-22",
+   "relative": false,
+   "title": "DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",
+   "type": "Rule",
+   "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and",
+   "variants": []
+  },
+  {
+   "comments_close_on": null,
+   "dates": "This rule is effective December 18, 2026.",
+   "effective_on": "2026-12-18",
+   "focus": [],
+   "label": "出口管制 BIS 規則",
+   "publication_date": "2026-12-22",
+   "relative": false,
+   "title": "Additions and Revisions to the Entity List",
+   "type": "Rule",
+   "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list",
+   "variants": []
+  },
+  {
+   "comments_close_on": "2027-02-19",
+   "dates": "This rule is effective June 1, 2027, except for amendatory instruction 1, which is effective December 21, 2026. Comments must be received by BIS no later than February 19, 2027.",
+   "effective_on": "2027-06-01",
+   "focus": [],
+   "label": "出口管制 BIS 規則",
+   "publication_date": "2026-12-21",
+   "relative": false,
+   "title": "Export Administration Regulations: Combined Space Reform (CSR)",
+   "type": "Rule",
+   "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr",
+   "variants": []
+  },
+  {
+   "comments_close_on": null,
+   "dates": "December 11, 2026: Date of Determination.",
+   "effective_on": null,
+   "focus": [],
+   "label": "USTR 301 關稅",
+   "publication_date": "2026-12-16",
+   "relative": false,
+   "title": "Notice of Determination in the Section 301 Investigation of Acts, Policies, and Practices of Mexico Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+   "type": "Notice",
+   "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25558/notice-of-determination-in-the-section-301-investigation-of-acts-policies-and-practices-of-mexico",
+   "variants": []
+  },
+  {
+   "comments_close_on": "2027-01-06",
+   "dates": "Comments may be submitted at any time but must be received by January 6, 2027.",
+   "effective_on": null,
+   "focus": [
+    "電池／儲能"
+   ],
+   "label": "232 關稅（商務部）",
+   "publication_date": "2026-12-16",
+   "relative": false,
+   "title": "Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and Their Derivatives",
+   "type": "Notice",
+   "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25552/notice-of-request-for-public-comments-on-section-232-national-security-investigation-of-imports-of",
+   "variants": []
+  },
+  {
+   "comments_close_on": null,
+   "dates": "Companies can submit applications on or after December 15, 2026.",
+   "effective_on": null,
+   "focus": [],
+   "label": "232 關稅（商務部）",
+   "publication_date": "2026-12-15",
+   "relative": false,
+   "title": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for UAS Under Proclamation 11055",
+   "type": "Notice",
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25491/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for-uas",
+   "variants": []
+  },
+  {
+   "comments_close_on": "2027-02-16",
+   "dates": "This rule is effective December 15, 2026. Comments must be received by BIS no later than February 16, 2027.",
+   "effective_on": "2026-12-15",
+   "focus": [
+    "先進晶片"
+   ],
+   "label": "出口管制 BIS 規則",
+   "publication_date": "2026-12-15",
+   "relative": false,
+   "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+   "type": "Rule",
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+   "variants": []
+  },
+  {
+   "comments_close_on": null,
+   "dates": "This rule is effective December 8, 2026.",
+   "effective_on": "2026-12-08",
+   "focus": [],
+   "label": "出口管制 BIS 規則",
+   "publication_date": "2026-12-10",
+   "relative": false,
+   "title": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
+   "type": "Rule",
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
+   "variants": []
+  },
+  {
+   "comments_close_on": null,
+   "dates": "Companies can submit applications on or after December 8, 2026.",
+   "effective_on": null,
+   "focus": [],
+   "label": "232 關稅（商務部）",
+   "publication_date": "2026-12-08",
+   "relative": false,
+   "title": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for Polysilicon and Polysilicon Derivatives Under Proclamation 11052",
+   "type": "Notice",
+   "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24863/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for",
+   "variants": []
+  },
+  {
+   "comments_close_on": null,
+   "dates": "The clarifications set out in this notice are effective with respect to certain polysilicon and polysilicon derivative products that are entered for consumption, or withdrawn from warehouse for consumption, on or after 12:01 a.m. eastern time on December 4, 2026.",
+   "effective_on": "2026-12-04",
+   "focus": [],
+   "label": "232 關稅（商務部）",
+   "publication_date": "2026-12-07",
+   "relative": false,
+   "title": "Notice of Clarifications to the Harmonized Tariff Schedule of the United States for Duties Imposed by Presidential Proclamation 11052",
+   "type": "Notice",
+   "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24712/notice-of-clarifications-to-the-harmonized-tariff-schedule-of-the-united-states-for-duties-imposed",
+   "variants": []
+  },
+  {
+   "comments_close_on": "2027-01-05",
+   "dates": "January 5, 2027: To be assured of consideration, submit requests to appear at the hearings, along with a summary of the testimony, by this date. January 5, 2027: Submit written comments by this date. January 25, 2027: The Section 301 Committee will convene public hearings in the main hearing room of the U.S. International Trade Commission, 500 E Street SW, Washington, DC 20436, beginning at 10:00 a.m., and continuing, as appropriate.",
+   "effective_on": null,
+   "focus": [
+    "台灣",
+    "中國供應"
+   ],
+   "label": "USTR 301 關稅",
+   "publication_date": "2026-12-03",
+   "relative": false,
+   "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Taiwan Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+   "type": "Notice",
+   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24558/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+   "variants": [
+    "Taiwan",
+    "Cambodia",
+    "Korea",
+    "Thailand",
+    "Japan",
+    "India",
+    "China",
+    "Bangladesh",
+    "Switzerland",
+    "Singapore",
+    "Vietnam",
+    "Indonesia",
+    "the European Union",
+    "Malaysia"
+   ]
+  },
+  {
+   "comments_close_on": "2026-12-30",
+   "dates": "November 27, 2026: Comment period opens. December 7, 2026: To be assured of consideration, submit requests to appear at the hearing, along with a summary of the testimony, by this date. December 30, 2026: Submit written comments by this date. January 14, 2027: The Section 301 Committee will convene a public hearing in Conference Rooms 1 and 2 at 1724 F Street NW, Washington DC, beginning at 10 a.m. If necessary, the hearing may continue on January 15, 2027. Seven calendar days after the last day of the public hearing: Submit post-hearing rebuttal comments.",
+   "effective_on": null,
+   "focus": [],
+   "label": "USTR 301 關稅",
+   "publication_date": "2026-11-30",
+   "relative": true,
+   "title": "Request for Comments Concerning Proposed Modification of Section 301 Action on Brazil's Acts, Policies, and Practices Related to Digital Trade and Electronic Payment Services; Unfair, Preferential Tariffs; Anti-Corruption Enforcement; Intellectual Property Protection; Ethanol Market Access; and Illegal Deforestation",
+   "type": "Notice",
+   "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24231/request-for-comments-concerning-proposed-modification-of-section-301-action-on-brazils-acts-policies",
+   "variants": []
+  },
+  {
+   "comments_close_on": "2027-01-15",
+   "dates": "The comment period for the ANPRM published on September 2, 2026, at 91 FR 56408, is extended. Comments must be received on or before January 15, 2027.",
+   "effective_on": null,
+   "focus": [
+    "進口人"
+   ],
+   "label": "海關 CBP 規則",
+   "publication_date": "2026-11-27",
+   "relative": false,
+   "title": "Heightened Import Disclosures for Supply Chain Visibility; Extension of Comment Period",
+   "type": "Proposed Rule",
+   "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24149/heightened-import-disclosures-for-supply-chain-visibility-extension-of-comment-period",
+   "variants": []
+  },
+  {
+   "comments_close_on": null,
+   "dates": "Importers may begin submitting documentation as described below on or after November 27, 2026.",
+   "effective_on": null,
+   "focus": [],
+   "label": "232 關稅（商務部）",
+   "publication_date": "2026-11-27",
+   "relative": false,
+   "title": "Extending Deadlines for Submissions by Importers of Automobiles Qualifying for Preferential Tariff Treatment Under the USMCA To Determine U.S. Content",
+   "type": "Notice",
+   "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24076/extending-deadlines-for-submissions-by-importers-of-automobiles-qualifying-for-preferential-tariff",
+   "variants": []
+  },
+  {
+   "comments_close_on": null,
+   "dates": "This rule is effective November 23, 2026.",
+   "effective_on": "2026-11-23",
+   "focus": [],
+   "label": "出口管制 BIS 規則",
+   "publication_date": "2026-11-25",
+   "relative": false,
+   "title": "Additions to the Entity List",
+   "type": "Rule",
+   "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list",
+   "variants": []
+  },
+  {
+   "comments_close_on": "2027-01-19",
+   "dates": "Effective date: This rule is effective November 19, 2026. Comment due date: Comments on the revisions and additions in this rule must be received by BIS no later than January 19, 2027.",
+   "effective_on": "2026-11-19",
+   "focus": [
+    "先進晶片"
+   ],
+   "label": "出口管制 BIS 規則",
+   "publication_date": "2026-11-19",
+   "relative": false,
+   "title": "Addressing Remote Access to Advanced Semiconductors",
+   "type": "Rule",
+   "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+   "variants": []
+  },
+  {
+   "comments_close_on": null,
+   "dates": "Applicable November 2, 2026.",
+   "effective_on": "2026-11-02",
+   "focus": [
+    "中國供應",
+    "貨櫃車架"
+   ],
+   "label": "反傾銷／反補貼（電氣、銅鋁、車架）",
+   "publication_date": "2026-11-13",
+   "relative": false,
+   "title": "Certain Chassis and Subassemblies Thereof From the People's Republic of China: Continuation of Antidumping Duty and Countervailing Duty Orders",
+   "type": "Notice",
+   "url": "https://www.federalregister.gov/documents/2026/11/13/2026-23177/certain-chassis-and-subassemblies-thereof-from-the-peoples-republic-of-china-continuation-of",
+   "variants": []
+  },
+  {
+   "comments_close_on": null,
+   "dates": "The modifications announced in the annexes to this notice further extend the exclusions through 11:59 p.m. eastern time on January 9, 2027.",
+   "effective_on": null,
+   "focus": [
+    "中國供應"
+   ],
+   "label": "USTR 301 關稅",
+   "publication_date": "2026-11-10",
+   "relative": false,
+   "title": "Notice of Product Exclusion Extensions: China's Acts, Policies, and Practices Related to Technology Transfer, Intellectual Property, and Innovation",
+   "type": "Notice",
+   "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22925/notice-of-product-exclusion-extensions-chinas-acts-policies-and-practices-related-to-technology",
+   "variants": []
+  },
+  {
+   "comments_close_on": null,
+   "dates": "This notice is effective as of Tuesday, November 3, 2026, at 12:01 a.m. EDT.",
+   "effective_on": "2026-11-03",
+   "focus": [],
+   "label": "USTR 301 關稅",
+   "publication_date": "2026-11-10",
+   "relative": false,
+   "title": "Notice of Determination To Extend Section 301 Investigation of Vietnam's Acts, Policies, and Practices Related to Intellectual Property Protection and Enforcement",
+   "type": "Notice",
+   "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22868/notice-of-determination-to-extend-section-301-investigation-of-vietnams-acts-policies-and-practices",
+   "variants": []
+  },
+  {
+   "comments_close_on": null,
+   "dates": "November 9, 2026: The actions taken in this investigation are further suspended through 11:59 p.m. Eastern Time on January 9, 2027.",
+   "effective_on": null,
+   "focus": [
+    "中國供應",
+    "航運"
+   ],
+   "label": "USTR 301 關稅",
+   "publication_date": "2026-11-10",
+   "relative": false,
+   "title": "Notice of Modification of Section 301 Action: China's Targeting of the Maritime, Logistics, and Shipbuilding Sectors for Dominance",
+   "type": "Notice",
+   "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22867/notice-of-modification-of-section-301-action-chinas-targeting-of-the-maritime-logistics-and",
+   "variants": []
+  },
+  {
+   "comments_close_on": null,
+   "dates": "Effective November 9, 2026, the amendments to 15 CFR parts 732, 734, 736, 744, and 748 in the interim final rule published at 90 FR 47201, on September 30, 2025, and stayed on November 10, 2025, at 90 FR 50857, are further stayed until January 10, 2027.",
+   "effective_on": "2026-11-09",
+   "focus": [],
+   "label": "出口管制 BIS 規則",
+   "publication_date": "2026-11-09",
+   "relative": false,
+   "title": "Extension of the Suspension of Expansion of End-User Controls for Affiliates of Certain Listed Entities",
+   "type": "Rule",
+   "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22793/extension-of-the-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed",
+   "variants": []
+  },
+  {
+   "comments_close_on": "2027-01-05",
+   "dates": "This interim final rule is effective on January 5, 2027. As explained in Section VII, licensed customs brokers may submit requests for delayed compliance with the changes in § 111.29 of title 19 of the Code of Federal Regulations (19 CFR 111.29) prior to January 5, 2027. All customs brokers are expected to be in full compliance with the requirements of this rule no later than May 6, 2027. Comment date: Comments on the rule must be received on or before January 5, 2027.",
+   "effective_on": "2027-01-05",
+   "focus": [
+    "進口人"
+   ],
+   "label": "海關 CBP 規則",
+   "publication_date": "2026-11-06",
+   "relative": false,
+   "title": "Heightened Requirements for Foreign Importers of Record",
+   "type": "Rule",
+   "url": "https://www.federalregister.gov/documents/2026/11/06/2026-22735/heightened-requirements-for-foreign-importers-of-record",
+   "variants": []
+  },
+  {
+   "comments_close_on": null,
+   "dates": null,
+   "effective_on": null,
+   "focus": [
+    "工業機械"
+   ],
+   "label": "總統公告（進口調整）",
+   "publication_date": "2026-11-02",
+   "relative": false,
+   "title": "Adjusting Imports of Robotics, Industrial Machinery, and Their Parts and Components Into the United States",
+   "type": "Presidential Document",
+   "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22385/adjusting-imports-of-robotics-industrial-machinery-and-their-parts-and-components-into-the-united",
+   "variants": []
+  },
+  {
+   "comments_close_on": null,
+   "dates": "Applicable November 2, 2026.",
+   "effective_on": "2026-11-02",
+   "focus": [
+    "變壓器／開關設備"
+   ],
+   "label": "反傾銷／反補貼（電氣、銅鋁、車架）",
+   "publication_date": "2026-11-02",
+   "relative": false,
+   "title": "Large Power Transformers From the Republic of Korea: Preliminary Results of Antidumping Duty Administrative Review; 2024-2025",
+   "type": "Notice",
+   "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22343/large-power-transformers-from-the-republic-of-korea-preliminary-results-of-antidumping-duty",
+   "variants": []
+  },
+  {
+   "comments_close_on": null,
+   "dates": null,
+   "effective_on": null,
+   "focus": [],
+   "label": "總統公告（進口調整）",
+   "publication_date": "2026-10-30",
+   "relative": false,
+   "title": "Further Modifying the Scope of Products of Canada Subject to the Additional Duties Imposed To Offset Canadian Discrimination Against the Commerce of the United States With Respect to Motor Vehicles",
+   "type": "Presidential Document",
+   "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22292/further-modifying-the-scope-of-products-of-canada-subject-to-the-additional-duties-imposed-to-offset",
+   "variants": []
+  },
+  {
+   "comments_close_on": null,
+   "dates": null,
+   "effective_on": null,
+   "focus": [],
+   "label": "總統公告（進口調整）",
+   "publication_date": "2026-10-28",
+   "relative": false,
+   "title": "Adjusting Imports of Wind Turbines and Their Parts and Components Into the United States",
+   "type": "Presidential Document",
+   "url": "https://www.federalregister.gov/documents/2026/10/28/2026-22049/adjusting-imports-of-wind-turbines-and-their-parts-and-components-into-the-united-states",
+   "variants": []
+  },
+  {
+   "comments_close_on": null,
+   "dates": "Applicable October 28, 2026.",
+   "effective_on": "2026-10-28",
+   "focus": [
+    "鋼鋁銅"
+   ],
+   "label": "反傾銷／反補貼（電氣、銅鋁、車架）",
+   "publication_date": "2026-10-28",
+   "relative": false,
+   "title": "Seamless Refined Copper Pipe and Tube From the Socialist Republic of Vietnam: Final Results of the Expedited First Sunset Review of the Antidumping Duty Order",
+   "type": "Notice",
+   "url": "https://www.federalregister.gov/documents/2026/10/28/2026-21930/seamless-refined-copper-pipe-and-tube-from-the-socialist-republic-of-vietnam-final-results-of-the",
+   "variants": []
+  }
+ ],
+ "rules_excluded": 23
+}
